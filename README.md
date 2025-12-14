@@ -408,7 +408,7 @@ multiple line:l m n o p q</code></pre>
 
 
 <div class="wp-block-group">
-<p>start_awk-ifで以下の二つのコードを実行しています</p>
+<p>start_awk-if.shで以下の二つのコードを実行しています</p>
 
 
 
